@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>扣扣影视传媒官网_影视制作与品牌影像服务_扣扣影视传媒</title>
+<meta name="description" content="扣扣影视传媒官网提供影视制作、品牌影像、短视频内容与视觉创意服务，覆盖策划、拍摄、后期与投放全流程，用专业影像为品牌讲好故事。">
+<meta name="keywords" content="扣扣影视传媒,影视制作,品牌影像,短视频内容,视觉创意">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b4f8a;
+  --brand-deep:#0f3358;
+  --accent:#e8663c;
+  --accent-soft:#fdf0ea;
+  --ink:#16232f;
+  --muted:#5a6b7a;
+  --line:#dfe7ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,51,88,.10);
+  --shadow-sm:0 4px 14px rgba(15,51,88,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section-head{max-width:720px;margin-bottom:clamp(26px,4vw,44px)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;margin-bottom:10px;
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.45rem,3vw,2.1rem);line-height:1.35;color:var(--brand-deep);letter-spacing:.01em}
+h3{font-size:1.1rem;color:var(--brand-deep);line-height:1.5}
+.lead{color:var(--muted);margin-top:12px;font-size:1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);background:#eef4fa}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#cf552e;transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,252,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;color:var(--brand-deep);
+  font-size:1.2rem;line-height:1;
+}
+.main-nav ul{display:flex;gap:6px;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:8px 13px;border-radius:9px;font-size:.93rem;
+  color:var(--muted);font-weight:500;transition:.2s;
+}
+.main-nav a:hover,.main-nav a.active{color:var(--brand);background:#e9f1f8}
+.nav-cta{display:inline-flex}
+@media (max-width:880px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:12px 4vw 20px;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:2px}
+  .main-nav a{padding:12px 14px;font-size:1rem}
+  .nav-cta{display:none}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(232,102,60,.20),transparent 62%),
+    radial-gradient(700px 420px at 8% 0%,rgba(27,79,138,.24),transparent 66%),
+    linear-gradient(160deg,#0d2b47 0%,#123a5d 52%,#1a4e7d 100%);
+  color:#eaf2fa;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(48px,8vw,96px) 0;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;letter-spacing:.01em;
+  color:#fff;margin:14px 0 18px;
+}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 66%,rgba(232,102,60,.55) 66%);
+  padding:0 2px;
+}
+.hero p{color:#c6dcee;max-width:34em;font-size:1rem}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .btn-ghost{border-color:rgba(255,255,255,.34);color:#eaf2fa}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.6)}
+.hero-stats{display:flex;gap:clamp(18px,3vw,40px);margin-top:36px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.75rem);color:#fff}
+.hero-stats div span{font-size:.82rem;color:#a9c6dd;letter-spacing:.04em}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.38);
+  object-fit:cover;width:100%;aspect-ratio:4/3;
+}
+.hero-badge{
+  position:absolute;left:-8px;bottom:-14px;background:#fff;color:var(--brand-deep);
+  border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);
+  font-size:.82rem;font-weight:600;display:flex;align-items:center;gap:9px;
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding-top:36px}
+  .hero-visual{order:-1}
+  .hero-badge{left:auto;right:12px;bottom:12px}
+}
+
+/* 数据条 */
+.brandbar{background:#fff;border-bottom:1px solid var(--line)}
+.brandbar .container{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:space-between;padding:20px 0;font-size:.9rem;color:var(--muted)}
+.brandbar b{color:var(--brand-deep);font-size:1.05rem;margin-right:6px}
+
+/* 服务卡片 */
+.grid-services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.svc-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;box-shadow:var(--shadow-sm);transition:.28s ease;position:relative;overflow:hidden;
+}
+.svc-card::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));transform:scaleX(0);transform-origin:left;transition:.3s;
+}
+.svc-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(15,51,88,.14);border-color:#c8dbea}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:16px;font-size:1.05rem;
+}
+.svc-card p{color:var(--muted);font-size:.93rem;margin-top:8px}
+.svc-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.svc-tags span{font-size:.75rem;background:#eef4fa;color:var(--brand);padding:3px 10px;border-radius:999px}
+
+/* 作品 */
+.works{background:#fff}
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:8px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:22px}
+.work-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:.28s ease;display:flex;flex-direction:column;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-card figure{overflow:hidden;position:relative;aspect-ratio:16/10;background:#e8eef4}
+.work-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work-card:hover figure img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;top:10px;left:10px;background:rgba(15,51,88,.86);color:#fff;
+  font-size:.72rem;padding:3px 10px;border-radius:999px;letter-spacing:.03em;
+}
+.work-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.work-body h3{font-size:1.02rem}
+.work-body p{color:var(--muted);font-size:.87rem;flex:1}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.like-btn{
+  background:#f3f7fb;border:1px solid var(--line);border-radius:999px;
+  padding:5px 13px;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.work-meta .year{font-size:.8rem;color:#8b9aa8}
+
+/* 流程 */
+.process{background:linear-gradient(180deg,#f6f9fc,#eaf1f8)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);padding:24px 22px;border:1px solid var(--line);
+  position:relative;transition:.25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2rem;font-weight:800;color:#dbe8f3;display:block;line-height:1;margin-bottom:12px;
+}
+.step h3{font-size:1rem;margin-bottom:6px}
+.step p{font-size:.88rem;color:var(--muted)}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:24px}
+@media (max-width:840px){.news-grid{grid-template-columns:1fr}}
+.news-feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+}
+.news-feature img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.news-feature div{padding:22px 24px 26px}
+.news-feature h3{font-size:1.22rem;margin-bottom:10px}
+.news-feature p{color:var(--muted);font-size:.92rem}
+.news-list{display:flex;flex-direction:column;gap:14px}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;
+  transition:.22s;cursor:default;
+}
+.news-item:hover{border-color:#c8dbea;box-shadow:var(--shadow-sm);transform:translateX(3px)}
+.news-item time{font-size:.76rem;color:var(--accent);font-weight:600;letter-spacing:.04em}
+.news-item h3{font-size:.98rem;margin:6px 0 4px}
+.news-item p{font-size:.85rem;color:var(--muted)}
+
+/* 口碑 */
+.voices{background:#fff}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.voice{
+  background:#f7fafd;border-radius:var(--radius);padding:24px;border:1px solid var(--line);
+  display:flex;flex-direction:column;gap:14px;
+}
+.voice p{font-size:.93rem;color:#33475a;font-style:normal}
+.voice footer{display:flex;align-items:center;gap:12px;margin-top:auto}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:0 0 auto;
+}
+.voice footer strong{display:block;font-size:.9rem;color:var(--brand-deep)}
+.voice footer span{font-size:.78rem;color:var(--muted)}
+
+/* 团队/创作者 */
+.people{background:linear-gradient(180deg,#eaf1f8,#f6f9fc)}
+.people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:.26s;display:flex;flex-direction:column;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.person div{padding:18px 20px 20px}
+.person h3{font-size:1rem}
+.person .role{color:var(--accent);font-size:.8rem;font-weight:600;margin-bottom:8px;display:block}
+.person p{font-size:.86rem;color:var(--muted)}
+.person .info-btn{
+  margin-top:14px;background:none;border:none;color:var(--brand);font-weight:600;
+  font-size:.85rem;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:5px;
+}
+.person .info-btn:hover{color:var(--accent);text-decoration:underline}
+
+/* FAQ */
+.faq-wrap{max-width:820px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 20px;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:14px;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f3f8fc}
+.faq-q .arrow{transition:.28s;color:var(--accent);flex:0 0 auto;font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease;color:var(--muted);font-size:.9rem}
+.faq-a div{padding:0 20px 20px}
+.faq-item.open .faq-a{max-height:340px}
+
+/* CTA / 联系 */
+.cta-band{
+  background:
+    radial-gradient(700px 300px at 90% 0%,rgba(232,102,60,.28),transparent 60%),
+    linear-gradient(120deg,#0f3358,#1b4f8a);
+  color:#eaf2fa;border-radius:20px;padding:clamp(30px,5vw,54px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;
+}
+@media (max-width:780px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{color:#fff}
+.cta-band p{color:#c1d8ea;margin-top:10px;font-size:.95rem}
+.contact form{display:flex;flex-direction:column;gap:12px}
+.contact label{font-size:.82rem;color:#c1d8ea;display:block;margin-bottom:5px}
+.contact input,.contact textarea,.contact select{
+  width:100%;padding:11px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.10);color:#fff;font-family:inherit;font-size:.9rem;
+}
+.contact input::placeholder,.contact textarea::placeholder{color:#9fbdd3}
+.contact input:focus,.contact textarea:focus,.contact select:focus{background:rgba(255,255,255,.18);border-color:#fff;outline:none}
+.contact select option{color:#16232f}
+.form-note{font-size:.78rem;color:#a9c6dd;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#0b2740;color:#a9c6dd;padding:clamp(40px,6vw,64px) 0 26px;margin-top:clamp(30px,5vw,60px)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:30px}
+@media (max-width:880px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:.04em}
+.site-footer p,.site-footer li,.site-footer a{font-size:.87rem;line-height:2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:20px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem;color:#7f9db5;
+}
+.footer-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:12px}
+.social-row{display:flex;gap:10px;margin-top:14px}
+.social-row button{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);color:#dbeaf5;
+  border-radius:999px;padding:6px 14px;font-size:.8rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.social-row button:hover{background:rgba(255,255,255,.22);color:#fff}
+
+/* Toast & Modal & BackTop */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.32s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,39,64,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:180;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:28px;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{font-size:1.15rem;margin-bottom:10px}
+.modal-box p{font-size:.9rem;color:var(--muted)}
+.modal-close{
+  position:absolute;top:12px;right:14px;background:none;border:none;font-size:1.3rem;
+  color:var(--muted);cursor:pointer;line-height:1;padding:6px;
+}
+.modal-close:hover{color:var(--accent)}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--accent);transform:translateY(-3px)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"扣扣影视传媒",
+  "alternateName":"扣扣影视传媒官网",
+  "url":"https://www.koukou-film.com/",
+  "description":"扣扣影视传媒专注影视制作、品牌影像、短视频内容与视觉创意，提供从策划、拍摄到后期与投放的一站式影像服务。",
+  "foundingDate":"2016",
+  "areaServed":"中国",
+  "knowsAbout":["影视制作","品牌影像","短视频内容","企业宣传片","视觉创意"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"商务合作",
+    "email":"hello@koukou-film.com",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="扣扣影视传媒首页">
+      <span class="logo-mark" aria-hidden="true">扣</span>
+      <span>扣扣影视传媒</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services" class="active">服务能力</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#people">创作团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#contact">预约拍摄</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#f2a58a">KOUKOU FILM &amp; MEDIA</span>
+        <h1>扣扣影视传媒：让每一帧画面<br><span class="hl">都成为品牌的说服力</span></h1>
+        <p>扣扣影视传媒是一家专注品牌影像的内容机构，从创意策划、分镜脚本、实景拍摄到后期调色与全渠道投放，用完整的制作链路为品牌提供可信赖的影视制作服务。我们相信好的影像不只被看见，更会被记住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#works">查看作品案例</a>
+          <a class="btn btn-ghost" href="#services">了解服务能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>600+</strong><span>交付影像项目</span></div>
+          <div><strong>120+</strong><span>长期合作品牌</span></div>
+          <div><strong>9年</strong><span>影视制作经验</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=70" alt="扣扣影视传媒摄制团队在片场调试电影摄影机进行品牌影像拍摄" loading="eager" width="1000" height="750">
+        <div class="hero-badge"><i></i>本季度档期开放中</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="brandbar">
+    <div class="container">
+      <span><b>全流程</b>策划 / 拍摄 / 后期 / 投放</span>
+      <span><b>多机型</b>电影机与航拍设备配置</span>
+      <span><b>可交付</b>4K 与竖屏多版本成片</span>
+      <span><b>守时</b>标准项目节点准时交付</span>
+    </div>
+  </div>
+
+  <!-- 服务 -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">服务能力</span>
+        <h2>覆盖品牌影像全周期的影视制作服务</h2>
+        <p class="lead">扣扣影视传媒把影视制作拆解为可被评估、可被管理的模块，让品牌在预算、周期与表达之间找到平衡。无论是企业形象片、产品短片还是社交短视频内容，我们都能给出清晰的执行方案。</p>
+      </div>
+      <div class="grid-services">
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true">影</div>
+          <h3>企业形象片</h3>
+          <p>从企业文化、生产现场到核心团队，扣扣影视传媒用叙事型影像梳理品牌资产，让观众在几分钟内理解一家企业的价值与气质。</p>
+          <div class="svc-tags"><span>脚本策划</span><span>访谈拍摄</span><span>成片调色</span></div>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true">品</div>
+          <h3>产品视觉短片</h3>
+          <p>围绕产品卖点设计镜头语言与灯光方案，微距、动态与合成多手段并用，让产品细节在画面中呈现出应有的质感。</p>
+          <div class="svc-tags"><span>产品布光</span><span>微距摄影</span><span>三维合成</span></div>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true">短</div>
+          <h3>短视频内容</h3>
+          <p>面向社交平台的竖屏内容策划与批量生产，扣扣影视传媒以节奏、钩子与情绪为优先，让短视频在信息流里具备停留能力。</p>
+          <div class="svc-tags"><span>竖屏拍摄</span><span>内容选题</span><span>批量剪辑</span></div>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true">后</div>
+          <h3>后期与包装</h3>
+          <p>剪辑、调色、混音、字幕与动态图形一站完成，规范的素材管理与版本命名让品牌后续二次剪辑与素材复用更从容。</p>
+          <div class="svc-tags"><span>剪辑</span><span>调色</span><span>动效包装</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section class="section works" id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">作品案例</span>
+        <h2>不同行业的品牌影像实践</h2>
+        <p class="lead">下面展示的是扣扣影视传媒近年交付的部分影像项目方向，涵盖制造、消费、文旅与科技等领域。可以按类型筛选，看看哪些表达方式适合你的品牌。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="brand" role="tab" aria-selected="false">形象片</button>
+        <button class="chip" data-filter="product" role="tab" aria-selected="false">产品片</button>
+        <button class="chip" data-filter="short" role="tab" aria-selected="false">短视频</button>
+        <button class="chip" data-filter="doc" role="tab" aria-selected="false">纪录影像</button>
+      </div>
+      <div class="works-grid" id="worksGrid">
+
+        <article class="work-card" data-type="brand">
+          <figure>
+            <span class="work-tag">企业形象片</span>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=65" alt="扣扣影视传媒为企业总部拍摄的企业形象片画面，玻璃幕墙与城市光影" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="work-body">
+            <h3>《向新而行》制造企业形象片</h3>
+            <p>以生产线的秩序感与研发团队的专注为两条叙事线，用克制镜头语言呈现一家制造企业的技术底色。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="128" aria-pressed="false">♡ <span>128</span></button>
+              <span class="year">2026</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="product">
+          <figure>
+            <span class="work-tag">产品片</span>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=65" alt="扣扣影视传媒拍摄的手表产品特写，用于产品视觉短片展示" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="work-body">
+            <h3>《时间的刻度》腕表产品短片</h3>
+            <p>微距镜头与慢速转台结合，把金属拉丝与表盘细节放大，让产品短片在静止画面里也有呼吸感。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="96" aria-pressed="false">♡ <span>96</span></button>
+              <span class="year">2026</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="short">
+          <figure>
+            <span class="work-tag">短视频内容</span>
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=65" alt="扣扣影视传媒为社交平台制作的竖屏短视频内容拍摄现场" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="work-body">
+            <h3>《一分钟城市》系列短视频</h3>
+            <p>以城市生活切片为主题，单条时长控制在六十秒内，强调开场三秒的信息钩子与情绪落点。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="214" aria-pressed="false">♡ <span>214</span></button>
+              <span class="year">2025</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="doc">
+          <figure>
+            <span class="work-tag">纪录影像</span>
+            <img src="https://images.unsplash.com/photo-1495567720989-cebdbdd97913?auto=format&fit=crop&w=800&q=65" alt="扣扣影视传媒纪录片项目中的人物采访拍摄画面" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="work-body">
+            <h3>《手艺人》非遗纪录短片</h3>
+            <p>跟拍三位手工艺人的日常工序，用自然光与同期声保留现场质感，让传统技艺的表达更接近真实。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="157" aria-pressed="false">♡ <span>157</span></button>
+              <span class="year">2025</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="brand">
+          <figure>
+            <span class="work-tag">企业形象片</span>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=65" alt="扣扣影视传媒拍摄的科技企业办公场景影像" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="work-body">
+            <h3>《连接之后》科技企业品牌片</h3>
+            <p>用空间的纵深与人物调度建立节奏，把抽象的科技概念转译为可感知的日常画面。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="183" aria-pressed="false">♡ <span>183</span></button>
+              <span class="year">2026</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="product">
+          <figure>
+            <span class="work-tag">产品片</span>
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=65" alt="扣扣影视传媒拍摄的酒店空间产品影像，泳池与建筑线条" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="work-body">
+            <h3>《栖居》文旅空间形象片</h3>
+            <p>以一天的光线变化为线索，串联空间、餐食与人，让文旅项目的影像表达更有停留感。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="142" aria-pressed="false">♡ <span>142</span></button>
+              <span class="year">2025</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">制作流程</span>
+        <h2>四步走的影视制作协作方式</h2>
+        <p class="lead">流程清晰意味着沟通成本更低。扣扣影视传媒在每个节点都提供可确认的交付物，让品牌方清楚知道项目进行到哪一步、下一步需要做什么。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求梳理与创意提案</h3>
+          <p>与品牌方对齐目标受众、传播场景与预算区间，输出创意方向与参考片，形成可讨论的初步方案与报价框架。</p>
+        </article>
+        <article class="step">
+          <h3>脚本分镜与筹备</h3>
+          <p>细化到镜头、台词与场地，完成分镜脚本、拍摄计划、人员与设备清单，提前排查拍摄现场可能出现的变量。</p>
+        </article>
+        <article class="step">
+          <h3>实景拍摄与现场把控</h3>
+          <p>导演、摄影、灯光与制片协同推进，现场按分镜执行并同步素材备份，保证拍摄进度与画面质量稳定。</p>
+        </article>
+        <article class="step">
+          <h3>后期制作与交付</h3>
+          <p>粗剪确认结构，精剪打磨节奏，配合调色、混音与字幕包装，输出横屏、竖屏等多版本成片供投放使用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">行业资讯</span>
+        <h2>影像行业观察与扣扣影视传媒动态</h2>
+        <p class="lead">影像的表达方式在持续变化。我们把项目中的经验与行业观察整理成短讯，供品牌方在规划内容时参考。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-feature">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1100&q=65" alt="影视制作现场灯架与摄影机布置，用于品牌影像拍摄资讯配图" loading="lazy" width="1100" height="620">
+          <div>
+            <time datetime="2026-11-18">2026 / 11 / 18</time>
+            <h3>品牌影像正在从“展示”走向“叙事”</h3>
+            <p>过去企业宣传片更强调规模与设备，如今越来越多品牌希望影像能承载真实的人物与情绪。扣扣影视传媒在近一年的项目中观察到，带有具体人物故事的影片，完播率与二次传播表现普遍优于纯展示型影片。这也要求前期策划阶段投入更多时间做访谈与素材梳理，而不是把重心全部放在拍摄当天的场面调度上。</p>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-10-30">2026 / 10 / 30</time>
+            <h3>竖屏内容的分镜逻辑与横屏有何不同</h3>
+            <p>竖屏画幅限制了横向信息量，镜头景别与人物站位需要重新设计，信息密度也要更高。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-12">2026 / 10 / 12</time>
+            <h3>扣扣影视传媒完成年度设备升级</h3>
+            <p>新增电影机与航拍设备，在低照度环境与运动镜头上的成片质量进一步提升。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-09-25">2026 / 09 / 25</time>
+            <h3>产品短片拍摄中灯光比镜头更重要吗</h3>
+            <p>材质与反射的控制往往决定产品质感，灯光方案需要早于器材选择进入讨论。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-09-06">2026 / 09 / 06</time>
+            <h3>影视制作预算该如何拆分配置</h3>
+            <p>前期、拍摄与后期大致按比例分配，预留一定弹性空间，项目推进会更从容。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section class="section voices">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">合作口碑</span>
+        <h2>品牌方如何评价扣扣影视传媒</h2>
+        <p class="lead">来自不同行业合作方的真实反馈，帮助我们持续优化协作方式与交付标准。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <p>“从提案到成片，扣扣影视传媒的沟通节奏很稳。中间我们改过两次方向，团队没有表现出情绪，而是重新梳理了脚本结构，最终成片比我们预期的更完整。”</p>
+          <footer>
+            <span class="avatar" aria-hidden="true">李</span>
+            <div><strong>李女士</strong><span>制造企业 品牌负责人</span></div>
+          </footer>
+        </article>
+        <article class="voice">
+          <p>“产品短片的质感是这次最惊喜的部分。拍摄前他们专门来看了产品实物，灯光方案做了两套比对，微距画面里的细节保留得很好。”</p>
+          <footer>
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><strong>周先生</strong><span>消费品牌 市场经理</span></div>
+          </footer>
+        </article>
+        <article class="voice">
+          <p>“我们需要的是一批能持续更新的短视频内容，扣扣影视传媒给出了选题清单和批量拍摄排期，效率很高，素材管理也很规整，后续自己剪辑时省了很多事。”</p>
+          <footer>
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><strong>陈女士</strong><span>文旅项目 内容运营</span></div>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作团队 -->
+  <section class="section people" id="people">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">创作团队</span>
+        <h2>扣扣影视传媒的核心创作力量</h2>
+        <p class="lead">一支以导演、摄影与后期为主干的稳定团队，长期协作形成了默契的分工与统一的审美标准。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=65" alt="扣扣影视传媒导演在片场沟通拍摄方案" loading="lazy" width="600" height="600">
+          <div>
+            <span class="role">导演 / 创意总监</span>
+            <h3>林澈</h3>
+            <p>擅长叙事型品牌影像，习惯在前期用大量访谈建立人物线索，作品风格克制而注重情绪落点。</p>
+            <button class="info-btn" data-person="林澈" data-role="导演 / 创意总监" data-desc="从业十年，主导过多支企业形象片与纪录短片，负责扣扣影视传媒创意方向的整体把控。">查看简介 →</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=65" alt="扣扣影视传媒摄影指导在户外调整摄影设备" loading="lazy" width="600" height="600">
+          <div>
+            <span class="role">摄影指导</span>
+            <h3>沈亦舟</h3>
+            <p>专注光影与镜头运动，对产品布光与低照度环境拍摄有丰富经验，负责拍摄方案的视觉落地。</p>
+            <button class="info-btn" data-person="沈亦舟" data-role="摄影指导" data-desc="负责摄影器材选型、灯光方案与现场影像质量控制，参与扣扣影视传媒大部分产品短片与形象片拍摄。">查看简介 →</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=65" alt="扣扣影视传媒后期剪辑师在调色台前工作" loading="lazy" width="600" height="600">
+          <div>
+            <span class="role">后期主管</span>
+            <h3>苏南</h3>
+            <p>负责剪辑结构与调色风格，擅长把拍摄素材重新组织出节奏感，让成片的观看体验更顺畅。</p>
+            <button class="info-btn" data-person="苏南" data-role="后期主管" data-desc="管理后期团队与素材流程，负责剪辑、调色与混音的最终品质把关，推动多版本成片的高效交付。">查看简介 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于影视制作的常见疑问</h2>
+        <p class="lead">以下问题来自品牌方在咨询扣扣影视传媒时最常提到的几点，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一支企业形象片的制作周期通常多久？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>常规项目从创意提案到最终交付大约需要四到六周。其中前期策划与脚本确认约一至两周，拍摄通常安排一到三天，后期剪辑与修改约两到三周。若涉及多地拍摄或复杂合成，周期会相应延长，我们会在报价阶段给出明确节点。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限时，影视制作应该如何取舍？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>建议优先保证脚本与创意方向的清晰度，再评估拍摄规模。扣扣影视传媒会提供不同配置的执行方案，例如减少拍摄场地数量、控制演员规模、采用更聚焦的镜头设计，把预算集中在最能体现品牌价值的画面上。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短视频内容可以批量拍摄吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以。批量拍摄需要先确定选题清单与统一视觉规范，再集中安排一到两天完成多条素材拍摄，后期分批剪辑交付。这种方式能显著降低单条内容的制作成本，也便于品牌保持更新频率。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄成片会提供哪些格式的版本？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>默认交付横屏高清成片，同时可根据投放需求输出竖屏版本、不同时长版本以及适配平台压缩要求的文件。字幕、片头片尾与品牌标识均可在交付前统一确认，避免二次处理带来的画质损失。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">外地项目可以承接吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以。扣扣影视传媒有跨城市执行经验，会根据项目地点安排人员与设备运输，并在拍摄前完成场地勘景或远程沟通，尽量降低异地拍摄的不确定性。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#f2a58a">合作咨询</span>
+          <h2>把你的品牌故事交给扣扣影视传媒</h2>
+          <p>填写简要需求，我们会在一个工作日内与你联系，沟通创意方向、拍摄排期与预算范围。也可以直接通过首页底部的方式联系我们。</p>
+          <div class="social-row">
+            <button type="button" id="copyLink">复制本页链接</button>
+            <button type="button" id="shareBtn">分享给同事</button>
+          </div>
+        </div>
+        <div class="contact">
+          <form id="contactForm" novalidate>
+            <div>
+              <label for="cname">联系人</label>
+              <input id="cname" name="name" type="text" placeholder="请输入你的称呼" required>
+            </div>
+            <div>
+              <label for="ctype">项目类型</label>
+              <select id="ctype" name="type">
+                <option>企业形象片</option>
+                <option>产品视觉短片</option>
+                <option>短视频内容</option>
+                <option>纪录影像</option>
+                <option>其他需求</option>
+              </select>
+            </div>
+            <div>
+              <label for="cmsg">需求简述</label>
+              <textarea id="cmsg" name="msg" rows="3" placeholder="简单描述你的品牌与期望的影像方向"></textarea>
+            </div>
+            <button class="btn btn-accent" type="submit">提交咨询</button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">扣</span>扣扣影视传媒</div>
+        <p>扣扣影视传媒专注影视制作与品牌影像内容，提供创意策划、实景拍摄、后期制作与多版本交付的一站式服务，用专业影像帮助品牌被清晰理解。</p>
+        <div class="social-row">
+          <button type="button" id="copyLink2">复制链接</button>
+          <button type="button" id="backTopFooter">回到顶部</button>
+        </div>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#services">企业形象片</a></li>
+          <li><a href="#services">产品视觉短片</a></li>
+          <li><a href="#services">短视频内容</a></li>
+          <li><a href="#services">后期与包装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#people">创作团队</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>商务邮箱：hello@koukou-film.com</li>
+          <li>合作电话：400-800-1360</li>
+          <li>工作时间：周一至周五 9:30–18:30</li>
+          <li>办公地址：创意产业园 B 座 5 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 扣扣影视传媒官网 · 保留所有权利</span>
+      <span>影视制作 / 品牌影像 / 短视频内容 / 视觉创意</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">简介</h3>
+    <p id="modalDesc"></p>
+  </div>
+</div>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航滚动高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function onScroll(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+    document.getElementById('backTop').classList.toggle('show', window.scrollY > 500);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  document.getElementById('backTopFooter').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-type') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      showToast('已筛选：' + chip.textContent + '（' + count + ' 个案例）');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (base + 1) : base;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      if(liked) showToast('已点赞这个案例');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'扣扣影视传媒官网', text:'品牌影像与影视制作服务', url:url}).catch(function(){});
+    }else{
+      copyLink();
+      showToast('当前环境不支持直接分享，链接已复制');
+    }
+  });
+
+  /* 作者/团队简介弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  document.querySelectorAll('.info-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalTitle.textContent = btn.getAttribute('data-person') + ' · ' + btn.getAttribute('data-role');
+      modalDesc.textContent = btn.getAttribute('data-desc');
+      modalMask.classList.add('show');
+    });
+  });
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 咨询表单 */
+  var form = document.getElementById('contactForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    if(!name){
+      note.textContent = '请先填写联系人，方便我们回复你。';
+      note.style.color = '#ffd0bf';
+      document.getElementById('cname').focus();
+      return;
+    }
+    var type = document.getElementById('ctype').value;
+    note.textContent = '已收到「' + name + '」的' + type + '咨询，我们会在一个工作日内联系你。';
+    note.style.color = '#bfe6c9';
+    form.reset();
+    showToast('咨询已提交');
+  });
+})();
+</script>
+</body>
+  </html>
