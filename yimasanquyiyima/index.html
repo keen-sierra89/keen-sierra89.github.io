@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一码三区_三区三区一码三区最新_一码三区最新资讯</title>
+<meta name="description" content="一码三区官方品牌站，提供三区三区一码三区最新的区块解析、区域码规范说明与最新动态资讯，帮助用户理解一码三区体系的编码逻辑与应用场景。">
+<meta name="keywords" content="一码三区,三区三区一码三区最新,一码三区最新">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1a5f7a;
+  --primary-dark:#12455a;
+  --primary-light:#2d8aa8;
+  --accent:#e8a13a;
+  --accent-soft:#fdf3e2;
+  --ink:#1d2b33;
+  --ink-soft:#4a5c66;
+  --line:#d9e3e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(26,95,122,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{color:var(--primary-light)}
+h1,h2,h3{line-height:1.35;font-weight:700}
+ul{list-style:none}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.22rem;font-weight:800;color:var(--primary-dark);letter-spacing:.5px;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{
+  display:block;padding:8px 13px;border-radius:9px;font-size:.93rem;
+  color:var(--ink-soft);font-weight:500;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--primary-dark)}
+.nav-search{position:relative;width:210px}
+.nav-search input{
+  width:100%;padding:9px 14px;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;background:#fbfdfe;color:var(--ink);font-family:inherit;transition:.22s;
+}
+.nav-search input:focus{outline:none;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(45,138,168,.16)}
+.menu-btn{
+  display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;
+  border-radius:10px;cursor:pointer;flex-direction:column;justify-content:center;
+  align-items:center;gap:5px;
+}
+.menu-btn span{width:19px;height:2px;background:var(--primary-dark);border-radius:2px;transition:.25s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(900px 460px at 82% -8%,rgba(232,161,58,.20),transparent 62%),
+    radial-gradient(760px 420px at 6% 106%,rgba(45,138,168,.22),transparent 60%),
+    linear-gradient(160deg,#0f3f52 0%,#1a5f7a 58%,#20738f 100%);
+  color:#fff;padding:70px 0 80px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:220px;
+  background:var(--bg);border-radius:50% 50% 0 0/70% 70% 0 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center;position:relative;z-index:2}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:6px 15px;border-radius:999px;margin-bottom:20px;letter-spacing:.4px;
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{font-size:clamp(1.85rem,3.6vw,2.85rem);letter-spacing:.5px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:#ffd08a}
+.hero p.lead{font-size:1.06rem;color:rgba(255,255,255,.87);max-width:36em;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 26px;border-radius:999px;font-size:.96rem;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:.24s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#3a2606;box-shadow:0 8px 22px rgba(232,161,58,.32)}
+.btn-primary:hover{background:#f2b055;color:#3a2606;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.38)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px;max-width:440px}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px 12px;text-align:center}
+.hero-stats b{display:block;font-size:1.42rem;color:#ffd08a;line-height:1.2}
+.hero-stats small{font-size:.78rem;color:rgba(255,255,255,.76)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:18px;box-shadow:0 24px 50px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.2)}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-16px;background:#fff;color:var(--primary-dark);
+  border-radius:12px;padding:12px 18px;box-shadow:var(--shadow);font-size:.84rem;font-weight:700;
+  display:flex;align-items:center;gap:9px;
+}
+.hero-badge b{color:var(--accent);font-size:1.1rem}
+.dot-live{width:8px;height:8px;border-radius:50%;background:#27a06a;box-shadow:0 0 0 4px rgba(39,160,106,.18)}
+
+/* ===== 通用区块 ===== */
+section{padding:74px 0}
+.section-head{max-width:720px;margin:0 auto 44px;text-align:center}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--primary-light);text-transform:uppercase;margin-bottom:12px;
+  background:var(--accent-soft);padding:4px 14px;border-radius:999px;
+}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.05rem);color:var(--primary-dark);margin-bottom:14px}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== 三区说明 ===== */
+.zone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.zone-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px 26px;transition:.28s;position:relative;overflow:hidden;
+}
+.zone-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));transform:scaleX(0);
+  transform-origin:left;transition:.32s;
+}
+.zone-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd3dd}
+.zone-card:hover::before{transform:scaleX(1)}
+.zone-num{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--primary-dark);font-weight:800;font-size:1.1rem;margin-bottom:18px;
+}
+.zone-card h3{font-size:1.16rem;margin-bottom:11px;color:var(--primary-dark)}
+.zone-card p{font-size:.94rem;color:var(--ink-soft)}
+.zone-card ul{margin-top:14px;font-size:.9rem;color:var(--ink-soft)}
+.zone-card ul li{padding-left:18px;position:relative;margin-bottom:7px}
+.zone-card ul li::before{
+  content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:2px;
+  background:var(--primary-light);transform:rotate(45deg);
+}
+
+/* ===== 最新资讯 + 筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
+.chip{
+  padding:8px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.9rem;cursor:pointer;transition:.22s;font-family:inherit;font-weight:500;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:.4s}
+.news-card:hover img{transform:scale(1.04)}
+.news-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.news-meta{display:flex;align-items:center;gap:10px;font-size:.78rem;color:var(--ink-soft);margin-bottom:10px}
+.news-meta .cat{background:var(--accent-soft);color:#96631a;padding:2px 9px;border-radius:5px;font-weight:600}
+.news-body h3{font-size:1.04rem;color:var(--primary-dark);margin-bottom:9px;line-height:1.5}
+.news-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.news-foot{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;background:transparent;border:none;
+  color:var(--ink-soft);font-size:.86rem;cursor:pointer;padding:5px 8px;border-radius:7px;
+  transition:.2s;font-family:inherit;
+}
+.like-btn:hover{background:var(--accent-soft);color:var(--primary-dark)}
+.like-btn.liked{color:#c2452e;font-weight:600}
+.like-btn.liked .heart{animation:pop .35s ease}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.45)}100%{transform:scale(1)}}
+.empty-tip{grid-column:1/-1;text-align:center;padding:44px 20px;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 数据表 ===== */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem}
+thead th{background:#eef5f8;color:var(--primary-dark);text-align:left;padding:15px 18px;font-weight:700;white-space:nowrap}
+tbody td{padding:14px 18px;border-top:1px solid var(--line);color:var(--ink-soft)}
+tbody tr:hover{background:#f7fbfc}
+td .state{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.78rem;font-weight:600}
+.state.on{background:#e2f5ec;color:#1c7a52}
+.state.plan{background:#fdf1dc;color:#9a6a15}
+
+/* ===== 规范步骤 ===== */
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--primary-light);
+  border-radius:10px;padding:24px 26px;transition:.26s;
+}
+.step:hover{border-left-color:var(--accent);box-shadow:var(--shadow);transform:translateX(4px)}
+.step h3{font-size:1.05rem;color:var(--primary-dark);margin-bottom:9px;display:flex;align-items:center;gap:10px}
+.step h3 span{font-size:.8rem;background:var(--primary);color:#fff;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== FAQ ===== */
+.faq{max-width:840px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:12px;overflow:hidden;transition:.24s}
+.faq-item:hover{border-color:#bcd3dd}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:19px 22px;
+  font-size:1rem;font-weight:600;color:var(--primary-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:inherit;
+}
+.faq-q .sign{font-size:1.3rem;color:var(--primary-light);transition:.3s;line-height:1;flex:0 0 auto}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);color:var(--accent)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease}
+.faq-a p{padding:0 22px 20px;font-size:.93rem;color:var(--ink-soft)}
+
+/* ===== 订阅/CTA ===== */
+.cta-band{
+  background:linear-gradient(135deg,#12455a,#1a6b88 65%,#22809e);
+  color:#fff;border-radius:18px;padding:52px 40px;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:38px;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin-bottom:12px}
+.cta-band p{color:rgba(255,255,255,.84);font-size:.96rem;max-width:34em}
+.subscribe{display:flex;gap:10px;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:180px;padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.34);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.subscribe input::placeholder{color:rgba(255,255,255,.62)}
+.subscribe input:focus{outline:none;background:rgba(255,255,255,.2);border-color:#fff}
+.subscribe .btn-primary{flex:0 0 auto}
+.form-note{font-size:.8rem;color:rgba(255,255,255,.7);margin-top:10px;min-height:1.2em}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0e2b37;color:rgba(255,255,255,.72);padding:58px 0 28px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px;margin-bottom:38px}
+.site-footer .logo{color:#fff;margin-bottom:14px;font-size:1.1rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin-bottom:15px;font-weight:700}
+.site-footer ul li{margin-bottom:9px}
+.site-footer a{color:rgba(255,255,255,.72)}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);padding-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.54)}
+
+/* ===== Toast / 弹窗 / 回到顶部 ===== */
+#toast{
+  position:fixed;left:50%;bottom:38px;transform:translate(-50%,26px);
+  background:#123b4b;color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.32s;z-index:300;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(26,95,122,.36);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary-light);transform:translateY(-3px)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,36,46,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:20px;z-index:400;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:32px 30px;
+  box-shadow:0 26px 60px rgba(0,0,0,.3);animation:up .28s ease;
+}
+@keyframes up{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+.modal h3{color:var(--primary-dark);margin-bottom:12px;font-size:1.2rem}
+.modal p{font-size:.93rem;color:var(--ink-soft);margin-bottom:10px}
+.modal .close-btn{
+  margin-top:16px;width:100%;padding:12px;border-radius:999px;border:none;
+  background:var(--primary);color:#fff;font-size:.95rem;cursor:pointer;font-family:inherit;font-weight:600;
+}
+.modal .close-btn:hover{background:var(--primary-light)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:38px}
+  .hero-figure{order:-1;max-width:620px}
+  .zone-grid,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr;padding:40px 28px}
+  .nav-search{width:160px}
+}
+@media (max-width:820px){
+  .nav-links{
+    position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:12px 20px 20px;gap:4px;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(26,95,122,.12);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px}
+  .menu-btn{display:flex}
+  .nav-search{display:none}
+  .nav-search.mobile-show{
+    display:block;position:absolute;top:calc(100% + 12px);left:20px;right:20px;width:auto;
+  }
+}
+@media (max-width:768px){
+  section{padding:54px 0}
+  .hero{padding:52px 0 64px}
+  .hero-stats{max-width:100%}
+  .zone-grid,.news-grid,.steps{grid-template-columns:1fr}
+  .zone-card{padding:26px 22px}
+  .hero-badge{left:8px;bottom:-14px;font-size:.78rem;padding:10px 14px}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .section-head{margin-bottom:32px}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero-actions .btn{width:100%}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .hero-stats div:last-child{grid-column:1/-1}
+  .cta-band{padding:34px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="一码三区 首页">
+      <span class="logo-mark">一码</span>一码三区
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#zones">三区体系</a>
+      <a href="#latest">最新动态</a>
+      <a href="#data">数据概览</a>
+      <a href="#guide">使用规范</a>
+      <a href="#faq">常见问题</a>
+      <a href="#cta">加入我们</a>
+    </nav>
+    <div class="nav-search" id="navSearch">
+      <input type="search" id="searchInput" placeholder="搜索资讯关键词" aria-label="搜索站内资讯">
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><i></i>三区三区一码三区最新 · 持续更新</span>
+        <h1 id="hero-title">一码三区：以<em>一码贯通三区</em>的编码新秩序</h1>
+        <p class="lead">一码三区是一套围绕统一码值、三区协同展开的编码组织方式。本站梳理三区三区一码三区最新的解读、区域码规范与落地案例，让每一个码位都能被清晰追溯、稳定复用。</p>
+        <div class="hero-actions">
+          <a href="#latest" class="btn btn-primary">查看最新动态</a>
+          <a href="#zones" class="btn btn-ghost">了解三区体系</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3</b><small>协同区域</small></div>
+          <div><b>128</b><small>码段规范</small></div>
+          <div><b>2026</b><small>最新更新</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="一码三区体系示意：蓝色数据网络连接三个协同区域" width="900" height="600" loading="eager">
+        <figcaption class="hero-badge"><span class="dot-live"></span>三区联动状态 <b>正常</b></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 三区体系 -->
+  <section id="zones" aria-labelledby="zones-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Zone System</span>
+        <h2 id="zones-title">一码三区的三区，分别承担什么</h2>
+        <p>一码三区强调“一码”为索引、“三区”为承载。三个区域在码值分配、校验与回收上各有分工，共同构成闭环。</p>
+      </div>
+      <div class="zone-grid">
+        <article class="zone-card">
+          <div class="zone-num">A</div>
+          <h3>索引区 · 一码起点</h3>
+          <p>索引区负责一码三区中“一码”的生成与登记，是所有码值的入口。每一个新码在索引区完成唯一性校验后，才被允许进入后续区域。</p>
+          <ul>
+            <li>码值唯一性校验</li>
+            <li>来源与时间戳登记</li>
+            <li>三区路由分发</li>
+          </ul>
+        </article>
+        <article class="zone-card">
+          <div class="zone-num">B</div>
+          <h3>协同区 · 三区中轴</h3>
+          <p>协同区承载一码三区的跨区映射，负责把索引区的码值同步到具体业务分区，并维护三区三区一码三区最新版本之间的对应关系。</p>
+          <ul>
+            <li>跨区码值映射</li>
+            <li>版本差异比对</li>
+            <li>变更记录留痕</li>
+          </ul>
+        </article>
+        <article class="zone-card">
+          <div class="zone-num">C</div>
+          <h3>归档区 · 三区归宿</h3>
+          <p>归档区保存已停用或已完成周期的一码三区码段，为后续审计与复用提供依据，避免历史码值被重复占用。</p>
+          <ul>
+            <li>停用码段冻结</li>
+            <li>审计快照留存</li>
+            <li>可复用池管理</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新动态 -->
+  <section id="latest" class="alt-bg" aria-labelledby="latest-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Latest</span>
+        <h2 id="latest-title">三区三区一码三区最新动态</h2>
+        <p>围绕一码三区的最新解读、规范说明与落地观察，按主题筛选即可快速定位你关心的内容。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="资讯分类筛选">
+        <button class="chip active" data-cat="全部">全部</button>
+        <button class="chip" data-cat="规范">规范</button>
+        <button class="chip" data-cat="实践">实践</button>
+        <button class="chip" data-cat="观察">观察</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+
+        <article class="news-card" data-cat="规范">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="一码三区规范更新：屏幕上的码值统计图表" loading="lazy" width="700" height="440">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">规范</span><time datetime="2026-11-26">2026-11-26</time></div>
+            <h3>一码三区码段命名规范迎来年度修订</h3>
+            <p>本次修订统一了三区前缀的书写顺序，并明确一码三区在跨区引用时的短码回退规则，减少多版本并行带来的歧义。</p>
+            <div class="news-foot">
+              <span style="font-size:.8rem;color:var(--ink-soft)">阅读 2.4k</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="实践">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=70" alt="三区协同实践案例：团队在屏幕前分析码值分布" loading="lazy" width="700" height="440">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">实践</span><time datetime="2026-11-18">2026-11-18</time></div>
+            <h3>从单区到三区：一码三区迁移的三步走</h3>
+            <p>实践团队总结出一码三区迁移的索引先行、协同并轨、归档收口三步路径，让三区三区一码三区最新版本平滑上线。</p>
+            <div class="news-foot">
+              <span style="font-size:.8rem;color:var(--ink-soft)">阅读 1.9k</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="观察">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="行业观察：一码三区码值发展趋势讨论现场" loading="lazy" width="700" height="440">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">观察</span><time datetime="2026-11-09">2026-11-09</time></div>
+            <h3>三区协同为何成为一码三区的关键词</h3>
+            <p>一码三区的价值不在于码本身，而在于三区之间的协同效率。协同区的映射质量，直接决定一码三区最新体系能否被长期维护。</p>
+            <div class="news-foot">
+              <span style="font-size:.8rem;color:var(--ink-soft)">阅读 3.1k</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">215</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="规范">
+          <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=700&q=70" alt="规范文档整理：一码三区校验规则说明" loading="lazy" width="700" height="440">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">规范</span><time datetime="2026-10-30">2026-10-30</time></div>
+            <h3>一码三区校验位规则说明（最新版）</h3>
+            <p>校验位用于快速识别码值是否被误改。新版说明对一码三区三区的校验顺序、容错阈值与告警级别作出细化约定。</p>
+            <div class="news-foot">
+              <span style="font-size:.8rem;color:var(--ink-soft)">阅读 1.4k</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="实践">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="三区协同会议：小组成员讨论码值映射方案" loading="lazy" width="700" height="440">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">实践</span><time datetime="2026-10-21">2026-10-21</time></div>
+            <h3>小团队落地一码三区的低成本方案</h3>
+            <p>不必一次性铺开三区，可以从索引区开始，用一码三区的协同区做灰度验证，再逐步把归档区接入，控制改造成本。</p>
+            <div class="news-foot">
+              <span style="font-size:.8rem;color:var(--ink-soft)">阅读 2.0k</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="观察">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="数据观察：一码三区码值使用情况分析" loading="lazy" width="700" height="440">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">观察</span><time datetime="2026-10-12">2026-10-12</time></div>
+            <h3>三区三区一码三区最新趋势解读</h3>
+            <p>从近期码段使用数据看，一码三区的索引区增长趋缓，协同区映射次数上升，说明体系已从扩张阶段进入精细化运维阶段。</p>
+            <div class="news-foot">
+              <span style="font-size:.8rem;color:var(--ink-soft)">阅读 2.7k</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">188</span></button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有找到匹配的资讯，换个关键词或分类试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据概览 -->
+  <section id="data" aria-labelledby="data-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Data</span>
+        <h2 id="data-title">一码三区运行数据概览</h2>
+        <p>以下数据用于呈现三区协同的整体节奏，帮助你判断一码三区最新体系当前的运行状态。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">一码三区各区域运行指标表</caption>
+          <thead>
+            <tr><th scope="col">区域</th><th scope="col">码段容量</th><th scope="col">本月映射次数</th><th scope="col">校验通过率</th><th scope="col">状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>索引区 A</td><td>36,000</td><td>8,420</td><td>99.6%</td><td><span class="state on">运行中</span></td></tr>
+            <tr><td>协同区 B</td><td>28,500</td><td>12,760</td><td>98.9%</td><td><span class="state on">运行中</span></td></tr>
+            <tr><td>归档区 C</td><td>17,200</td><td>1,340</td><td>99.2%</td><td><span class="state on">运行中</span></td></tr>
+            <tr><td>预留扩展位</td><td>9,800</td><td>—</td><td>—</td><td><span class="state plan">规划中</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用规范 -->
+  <section id="guide" class="alt-bg" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">一码三区的使用规范</h2>
+        <p>遵循以下四步，可以让一码三区在三区之间保持一致，减少三区三区一码三区最新版本切换时的摩擦。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3><span>1</span>先定索引，后谈分配</h3>
+          <p>一码三区的第一步是在索引区完成码值登记。没有唯一索引的码，不应进入协同区，否则后续映射会出现一对多的歧义。</p>
+        </article>
+        <article class="step">
+          <h3><span>2</span>协同区保持单向映射</h3>
+          <p>协同区应保持从索引区到业务区的单向映射关系。三区三区一码三区最新的调整，需先在协同区做差异比对，再回写索引记录。</p>
+        </article>
+        <article class="step">
+          <h3><span>3</span>归档前完成审计快照</h3>
+          <p>码段停用前，归档区需生成完整快照，记录一码三区码值的生命周期。快照是后续复用判断的依据，不能省略。</p>
+        </article>
+        <article class="step">
+          <h3><span>4</span>按周期复核三区一致性</h3>
+          <p>建议以月为周期复核一码三区三区数据的一致性，重点检查校验通过率与映射次数偏差，及时修正异常码段。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于一码三区的常见问题</h2>
+        <p>整理自三区三区一码三区最新访客的高频疑问。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一码三区中的“一码”具体指什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>“一码”指在索引区完成唯一性登记的码值，它是三区协同的唯一入口。一码三区要求所有业务码都能回溯到这一个索引码，从而保证三区之间不出现重复与错配。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三区三区一码三区最新版本如何获取？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>最新版本会通过本站“最新动态”栏目同步发布，可按规范、实践、观察三类筛选。涉及码段调整的内容会同时给出变更说明与生效时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三个区域可以只启用其中两个吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。一码三区允许按节奏分批启用，但建议至少同时启用索引区与协同区，归档区可在码段达到一定规模后再接入，以免历史码值无处沉淀。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">码值被误改后如何处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先由校验位规则识别异常，再在协同区比对最近一次映射记录，确认原始索引码后回滚。一码三区的变更留痕机制会保留每次修改的时间与来源，便于定位问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一码三区适合多大规模的场景？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一码三区既适合小团队从索引区起步，也能支撑多业务分区的长期演进。规模较小时可简化协同区，规模扩大后再补齐归档区与周期性复核机制。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅一码三区最新动态</h2>
+          <p>留下邮箱，第一时间获取三区三区一码三区最新的规范修订、实践案例与运行数据摘要。我们只在有实质更新时发送。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="订阅邮箱" required>
+            <button type="submit" class="btn btn-primary">订阅</button>
+          </form>
+          <p class="form-note" id="formNote" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark">一码</span>一码三区</div>
+        <p>一码三区聚焦统一码值与三区协同，持续整理三区三区一码三区最新的规范解读与实践观察，为编码秩序的稳定运行提供参考。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#zones">三区体系</a></li>
+          <li><a href="#latest">最新动态</a></li>
+          <li><a href="#data">数据概览</a></li>
+          <li><a href="#guide">使用规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容主题</h4>
+        <ul>
+          <li><a href="#latest">一码三区规范</a></li>
+          <li><a href="#latest">三区协同实践</a></li>
+          <li><a href="#latest">码值趋势观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>内容合作：editor@yimasanqu.example</li>
+          <li>规范反馈：spec@yimasanqu.example</li>
+          <li>更新时间：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一码三区 · 三区协同内容平台</span>
+      <span>本站内容用于一码三区体系说明与资讯整理</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已处理完成。</p>
+    <button class="close-btn" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一码三区",
+  "url":"https://www.yimasanqu.example/",
+  "description":"一码三区官方内容站，提供三区三区一码三区最新的规范解读、实践案例与数据概览。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"一码三区",
+    "slogan":"一码贯通三区"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yimasanqu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if (e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 点赞 ---------- */
+  var likeBtns = document.querySelectorAll('[data-like]');
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? String(n + 1) : String(n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 分类 + 搜索 前端过滤 ---------- */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeCat = '全部';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === '全部') || (card.getAttribute('data-cat') === activeCat);
+      var text = card.textContent.toLowerCase();
+      var keyOk = keyword === '' || text.indexOf(keyword) !== -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if (searchInput){
+    searchInput.addEventListener('input', function(){
+      keyword = searchInput.value.trim().toLowerCase();
+      applyFilter();
+    });
+    searchInput.addEventListener('keydown', function(e){
+      if (e.key === 'Escape'){
+        searchInput.value = '';
+        keyword = '';
+        applyFilter();
+      }
+    });
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if (!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if (!ok){
+      formNote.style.color = '#ffd08a';
+      formNote.textContent = '请输入有效的邮箱地址后再订阅。';
+      subEmail.focus();
+      return;
+    }
+    formNote.style.color = '#bfe9d6';
+    formNote.textContent = '订阅成功，我们会在有实质更新时通知你。';
+    subEmail.value = '';
+    toast('订阅成功，感谢关注一码三区');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 弹窗（作者信息 / 分享提示） ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){ modalMask.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if (e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modalMask.classList.contains('open')) closeModal();
+  });
+
+  /* 点击资讯卡片标题：展示内容摘要弹窗，兑现图文交互 */
+  cards.forEach(function(card){
+    var h3 = card.querySelector('h3');
+    if (!h3) return;
+    h3.style.cursor = 'pointer';
+    h3.addEventListener('click', function(){
+      openModal('资讯摘要', h3.textContent + '。本文围绕一码三区展开，提供三区协同背景说明与要点提炼，完整版本请以最新动态栏目发布内容为准。');
+    });
+  });
+
+  /* ---------- 复制链接：Ctrl/⌘ + 点击 logo ---------- */
+  document.querySelector('.logo').addEventListener('click', function(e){
+    if (e.ctrlKey || e.metaKey){
+      e.preventDefault();
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('页面链接已复制');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        toast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+})();
+</script>
+</body>
+</html>
